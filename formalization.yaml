@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Two count windows determine a hidden Markov generator
+  description: Exact homogeneous and stationary-switch identification, downstream identification without stationarity, and explicit finite ordinary count-mass cutoff for hidden CTMCs with unknown distinct reporter rates.
+  authors:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+  responsible_maintainers:
+  - name: John Tripodo
+    github: jjtripodo-lgtm
+classification:
+  arxiv:
+  - math.PR
+  - math.ST
+sources:
+- title: Two count windows determine a hidden Markov generator
+  authors:
+  - John Tripodo
+  type: paper
+  relationship: formalizes
+  note: Private December 2026 manuscript and finite-count formal successor.
+formalization:
+  language: Lean 4
+  toolchain: leanprover/lean4:v4.36.0
+  mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: AI-assisted mathematical derivation and Lean formalization
+  notes: No human review, publication consent, or contributor attestation inferred.
+fidelity:
+  divergences: The canonical Poisson-uniformization path realization defines the finite CTMC count law; initial positive masses need not be normalized in the exact inverse. The finite cutoff is expressed for Fin-indexed hidden states, bounded by N, using exact ordinary count entries, with known positive durations common to the compared models. Full-support and separated positive-rate statistical minimax in the paper and EPR corollaries remain outside these targets.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: Exact donors strictly independently replayed; this modular successor has its own build and protected Comparator gate. Protected Comparator pending until a sandbox-capable host is available.
+alignment:
+  namespace: OracleCompleteInverse
+  statements:
+  - source: Homogeneous identification from full count law
+    lean: OracleCompleteInverse.generator_homogeneous_exact
+    module: Solution
+    status: proved
+  - source: Stationary switch identification from full count law
+    lean: OraclePhysicalReverse.generator_switch_exact
+    module: Solution
+    status: proved
+  - source: Downstream identification from full count law
+    lean: OraclePhysicalReverse.generator_downstream_exact
+    module: Solution
+    status: proved
+  - source: Homogeneous identification from finitely many count entries
+    lean: OracleActualRay.generator_homogeneous_finite_exact
+    module: Solution
+    status: proved
+  - source: Finite count law determines full switched count law
+    lean: OracleActualRay.generator_switch_finite_countMass
+    module: Solution
+    status: proved
+  - source: Stationary switch identification from finitely many count entries
+    lean: OracleActualRay.generator_switch_finite_exact
+    module: Solution
+    status: proved
+  - source: Downstream identification from finitely many count entries
+    lean: OracleActualRay.generator_downstream_finite_exact
+    module: Solution
+    status: proved

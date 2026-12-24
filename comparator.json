@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OracleCompleteInverse.generator_homogeneous_exact",
+    "OraclePhysicalReverse.generator_switch_exact",
+    "OraclePhysicalReverse.generator_downstream_exact",
+    "OracleActualRay.generator_homogeneous_finite_exact",
+    "OracleActualRay.generator_switch_finite_countMass",
+    "OracleActualRay.generator_switch_finite_exact",
+    "OracleActualRay.generator_downstream_finite_exact"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
