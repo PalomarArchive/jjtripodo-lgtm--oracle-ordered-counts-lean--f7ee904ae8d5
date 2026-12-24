@@ -1,6 +1,7 @@
 version: v0.4
 project:
   name: Two count windows determine a hidden Markov generator
+  license: Apache-2.0
   description: Exact homogeneous and stationary-switch identification, downstream identification without stationarity, and explicit finite ordinary count-mass cutoff for hidden CTMCs with unknown distinct reporter rates.
   authors:
   - name: John Tripodo
@@ -18,7 +19,7 @@ sources:
   - John Tripodo
   type: paper
   relationship: formalizes
-  note: Private December 2026 manuscript and finite-count formal successor.
+  note: December 2026 manuscript and finite-count formalization.
 formalization:
   language: Lean 4
   toolchain: leanprover/lean4:v4.36.0
@@ -34,7 +35,7 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers: []
-  notes: Exact donors strictly independently replayed; this modular successor has its own build and protected Comparator gate. Protected Comparator pending until a sandbox-capable host is available.
+  notes: Exact donors independently replayed; the mathematical source and Comparator configuration passed the protected Comparator and paranoid mode. Only non-proof YAML metadata was updated afterward for registry intake; no theorem statement or proof source changed.
 alignment:
   namespace: OracleCompleteInverse
   statements:
